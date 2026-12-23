@@ -11,7 +11,7 @@
     "verify": "tsc -b && rspeedy build"
   },
   "dependencies": {
-    "@lynx-js/genui": "0.7.2",
+    "@lynx-js/genui": "0.10.0",
     "@lynx-js/luna-styles": "0.2.2",
     "@lynx-js/lynx-ui": "3.141.0",
     "@lynx-js/react": "0.129.1"
